@@ -89,8 +89,6 @@ The board has two layers and measures 45.7 × 22.9 mm.
 | :--- | :--- |
 | [`PCB/Gerber_CrossRoad_LAB_USB_to_Serial_TTL_Rev1.zip`](PCB/Gerber_CrossRoad_LAB_USB_to_Serial_TTL_Rev1.zip) | Gerber and drill files, ready for production |
 | [`PCB/BOM_CrossRoad_LAB_USB_to_Serial_TTL_Rev1.csv`](PCB/BOM_CrossRoad_LAB_USB_to_Serial_TTL_Rev1.csv) | Bill of materials with LCSC part numbers |
-| [`docs/3d/CrossRoad_LAB_USB_to_Serial_TTL_Rev1.glb`](docs/3d/CrossRoad_LAB_USB_to_Serial_TTL_Rev1.glb) | Detailed 3D model with textures |
-| [`docs/3d/CrossRoad_LAB_USB_to_Serial_TTL_Rev1.step`](docs/3d/CrossRoad_LAB_USB_to_Serial_TTL_Rev1.step) | CAD model for enclosure design |
 
 The 3D models were generated from the Gerber files. In the STEP file the board outline and holes are exact, while components are simplified volumes. Check the dimensions of your parts before manufacturing an enclosure.
 
